@@ -1,0 +1,12 @@
+{
+  "wordpress": {
+    "url": "https://你的網站.com",
+    "username": "你的WordPress帳號",
+    "app_password": "xxxx xxxx xxxx xxxx xxxx xxxx"
+  },
+  "defaults": {
+    "status": "publish",
+    "comment_status": "open",
+    "ping_status": "open"
+  }
+}
