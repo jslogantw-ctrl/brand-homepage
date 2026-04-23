@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>關於文案像你 — 把模糊的你，整理成市場看得懂的語言</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --js-primary: #2f4555;
+    --js-accent: #ff914d;
+    --js-meet: #6b7c6a;
+    --js-bg-warm: #f7f5f0;
+    --js-bg-sand: #f0ebe4;
+    --js-bg-white: #ffffff;
+    --js-text: #2f4555;
+    --js-text-soft: #5c6b75;
+    --js-text-faint: #8a95a0;
+    --js-text-on-dark: #ddd9d3;
+    --js-line: #d8d1c4;
+    --js-line-soft: #e8e2d5;
+    --js-font-serif: "Noto Serif TC", Georgia, serif;
+    --js-font-sans: "Noto Sans TC", -apple-system, "PingFang TC", sans-serif;
+    --js-max: 1180px;
+    --js-read: 720px;
+    --js-wide: 1000px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--js-font-sans);
+    font-weight: 400;
+    color: var(--js-text);
+    background: var(--js-bg-warm);
+    line-height: 1.9;
+    font-size: 17px;
+    letter-spacing: 0.02em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--js-font-serif);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+    color: var(--js-primary);
+  }
+
+  p { margin-bottom: 1.4em; }
+  p:last-child { margin-bottom: 0; }
+
+  .js-container {
+    max-width: var(--js-max);
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  .js-read {
+    max-width: var(--js-read);
+    margin: 0 auto;
+  }
+
+  .js-wide {
+    max-width: var(--js-wide);
+    margin: 0 auto;
+  }
+
+  section { padding: 120px 0; }
+
+  .js-eyebrow {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 28px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--js-line);
+  }
+
+  .js-eyebrow-num {
+    font-family: var(--js-font-serif);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--js-accent);
+    letter-spacing: 0.12em;
+  }
+
+  .js-eyebrow-label {
+    font-family: var(--js-font-sans);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--js-primary);
+    letter-spacing: 0.18em;
+  }
+
+  .js-eyebrow-en {
+    font-family: var(--js-font-sans);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--js-text-faint);
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  .js-eyebrow-center { display: inline-flex; }
+
+  .js-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 38px;
+    font-family: var(--js-font-sans);
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    border-radius: 999px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+  }
+
+  .js-btn-primary {
+    background: var(--js-accent);
+    color: #ffffff;
+    border-color: var(--js-accent);
+  }
+
+  .js-btn-primary:hover {
+    background: #e67d3a;
+    border-color: #e67d3a;
+    transform: translateY(-1px);
+  }
+
+  .js-btn-outline {
+    background: transparent;
+    color: var(--js-primary);
+    border-color: var(--js-primary);
+  }
+
+  .js-btn-outline:hover {
+    background: var(--js-primary);
+    color: #ffffff;
+  }
+
+  .js-cta-group {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .js-hero {
+    position: relative;
+    min-height: 82vh;
+    padding: 140px 0 110px;
+    background: var(--js-bg-warm);
+    overflow: hidden;
+  }
+
+  .js-hero-inner {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+
+  .js-hero-tag {
+    display: inline-block;
+    font-family: var(--js-font-sans);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--js-accent);
+    letter-spacing: 0.32em;
+    margin-bottom: 32px;
+    padding: 6px 14px;
+    border: 1px solid var(--js-accent);
+    border-radius: 2px;
+  }
+
+  .js-hero h1 {
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--js-primary);
+    margin-bottom: 28px;
+    letter-spacing: 0.03em;
+  }
+
+  .js-hero-sub {
+    font-family: var(--js-font-sans);
+    font-size: clamp(16px, 1.3vw, 18px);
+    color: var(--js-text-soft);
+    line-height: 2;
+    max-width: 500px;
+    margin-bottom: 20px;
+    font-weight: 400;
+  }
+
+  .js-hero-definition {
+    display: block;
+    padding: 20px 0 0;
+    margin-top: 24px;
+    margin-bottom: 44px;
+    border-top: 1px solid var(--js-line);
+    font-family: var(--js-font-serif);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--js-primary);
+    line-height: 1.8;
+    letter-spacing: 0.06em;
+    max-width: 460px;
+  }
+
+  .js-hero-definition em {
+    font-style: normal;
+    color: var(--js-accent);
+  }
+
+  .js-hero-visual {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 440px;
+    justify-self: end;
+  }
+
+  .js-hero-svg { width: 100%; height: 100%; }
+
+  .js-hero-visual-caption {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    font-family: var(--js-font-sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    white-space: nowrap;
+  }
+
+  .js-caption-item { display: inline-flex; align-items: center; gap: 6px; }
+  .js-caption-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+  .js-caption-dot-blue { background: var(--js-primary); }
+  .js-caption-dot-meet { background: var(--js-meet); }
+  .js-caption-dot-orange { background: var(--js-accent); }
+  .js-caption-label { color: var(--js-text-soft); }
+
+  .js-s2 { background: var(--js-bg-warm); padding: 120px 0; }
+  .js-s2 h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 36px; font-weight: 700; }
+  .js-s2-lead { font-family: var(--js-font-serif); font-size: 18px; font-weight: 500; color: var(--js-primary); line-height: 1.9; margin-bottom: 48px; padding-left: 20px; border-left: 3px solid var(--js-accent); }
+  .js-s2 p { font-size: 17px; line-height: 2.05; color: var(--js-text); margin-bottom: 1.6em; }
+  .js-s2 .js-emphasis { color: var(--js-accent); font-weight: 500; }
+
+  .js-s3 { background: var(--js-bg-sand); padding: 140px 0; position: relative; }
+  .js-s3-header { text-align: center; margin-bottom: 72px; max-width: 720px; margin-left: auto; margin-right: auto; }
+  .js-s3-header h2 { font-size: clamp(26px, 3vw, 36px); margin-bottom: 24px; font-weight: 700; line-height: 1.5; }
+  .js-s3-definition { font-family: var(--js-font-serif); font-size: 17px; font-weight: 500; color: var(--js-text); line-height: 1.9; max-width: 640px; margin: 0 auto; padding: 24px 32px; background: rgba(255,255,255,0.5); border-left: 3px solid var(--js-accent); border-right: 3px solid var(--js-accent); text-align: left; }
+  .js-s3-definition strong { color: var(--js-accent); font-weight: 700; }
+  .js-s3-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-bottom: 72px; }
+  .js-s3-card { background: var(--js-bg-warm); padding: 52px 36px 44px; border-radius: 2px; position: relative; border-top: 3px solid var(--js-accent); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .js-s3-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(47, 69, 85, 0.08); }
+  .js-s3-card-index { font-family: var(--js-font-serif); font-size: 13px; font-weight: 500; color: var(--js-accent); letter-spacing: 0.24em; margin-bottom: 18px; display: block; }
+  .js-s3-card-title-group { margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--js-line-soft); }
+  .js-s3-card-phase { font-family: var(--js-font-sans); font-size: 12px; font-weight: 500; color: var(--js-text-faint); letter-spacing: 0.2em; margin-bottom: 8px; display: block; }
+  .js-s3-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 6px; color: var(--js-primary); }
+  .js-s3-card-method { font-family: var(--js-font-serif); font-size: 15px; font-weight: 500; color: var(--js-meet); letter-spacing: 0.06em; }
+  .js-s3-card p { font-size: 15.5px; color: var(--js-text-soft); line-height: 1.95; margin: 0; }
+  .js-s3-closing { max-width: var(--js-read); margin: 0 auto; text-align: center; }
+  .js-s3-closing p { font-size: 17px; color: var(--js-text); line-height: 2; }
+
+  .js-s4 { background: var(--js-bg-warm); padding: 140px 0; }
+  .js-s4-header { text-align: center; margin-bottom: 64px; }
+  .js-s4-header h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 700; margin-bottom: 16px; }
+  .js-s4-header .js-subtitle { font-size: 16px; color: var(--js-text-soft); font-family: var(--js-font-sans); }
+  .js-s4-list { max-width: 780px; margin: 0 auto; }
+  .js-s4-item { padding: 44px 52px; background: var(--js-bg-sand); margin-bottom: 20px; border-radius: 4px; border-left: 4px solid var(--js-accent); }
+  .js-s4-item .js-opener { font-family: var(--js-font-serif); font-weight: 700; font-size: 20px; color: var(--js-primary); margin-bottom: 14px; display: block; }
+  .js-s4-item p { font-size: 16px; color: var(--js-text-soft); line-height: 2; margin: 0; }
+  .js-s4-closing { text-align: center; margin-top: 64px; max-width: var(--js-read); margin-left: auto; margin-right: auto; }
+  .js-s4-closing p { font-size: 17px; color: var(--js-text); line-height: 2; }
+  .js-s4-closing .js-highlight { color: var(--js-accent); font-weight: 500; }
+
+  .js-s5 { background: var(--js-bg-sand); padding: 140px 0; }
+  .js-s5-header { max-width: var(--js-read); margin: 0 auto 48px; }
+  .js-s5-header h2 { font-size: clamp(28px, 3.2vw, 38px); margin-bottom: 14px; font-weight: 700; }
+  .js-s5-header .js-subtitle { font-size: 18px; color: var(--js-text-soft); font-family: var(--js-font-sans); }
+  .js-s5-body { max-width: var(--js-read); margin: 0 auto; }
+  .js-s5-intro { font-size: 17px; line-height: 2; color: var(--js-text); margin-bottom: 40px; }
+  .js-checklist { list-style: none; margin: 0 0 48px; padding: 40px 0; border-top: 1px solid var(--js-line); border-bottom: 1px solid var(--js-line); counter-reset: js-check; }
+  .js-checklist li { padding: 16px 0 16px 56px; position: relative; font-size: 17px; color: var(--js-text); line-height: 1.8; counter-increment: js-check; }
+  .js-checklist li::before { content: counter(js-check, decimal-leading-zero); position: absolute; left: 0; top: 16px; font-family: var(--js-font-serif); font-size: 13px; font-weight: 500; color: var(--js-accent); letter-spacing: 0.1em; }
+  .js-s5-closing p { font-size: 17px; line-height: 2; color: var(--js-text); margin-bottom: 1.6em; }
+  .js-s5-cta { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--js-line); text-align: center; }
+  .js-s5-cta p { color: var(--js-text-soft); font-size: 16px; margin-bottom: 24px; }
+
+  .js-s6 { background: var(--js-primary); color: var(--js-text-on-dark); padding: 160px 0; text-align: center; position: relative; overflow: hidden; }
+  .js-s6-deco { position: absolute; opacity: 0.08; pointer-events: none; }
+  .js-s6-deco-1 { top: -120px; left: -80px; width: 400px; height: 400px; }
+  .js-s6-deco-2 { bottom: -100px; right: -60px; width: 350px; height: 350px; }
+  .js-s6-inner { position: relative; z-index: 2; max-width: 760px; margin: 0 auto; }
+  .js-s6 .js-eyebrow { border-bottom-color: rgba(221, 217, 211, 0.3); }
+  .js-s6 .js-eyebrow-label { color: var(--js-text-on-dark); }
+  .js-s6 h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.6; font-weight: 700; margin-bottom: 14px; color: #ffffff; }
+  .js-s6 .js-s6-sub { font-family: var(--js-font-sans); font-size: 18px; color: var(--js-accent); margin-bottom: 56px; letter-spacing: 0.04em; }
+  .js-s6-body { max-width: var(--js-read); margin: 0 auto; text-align: left; }
+  .js-s6-body p { font-size: 17px; line-height: 2.1; color: var(--js-text-on-dark); margin-bottom: 1.6em; }
+  .js-s6-body p:last-child { margin-bottom: 0; }
+
+  .js-s7 { background: var(--js-bg-warm); padding: 140px 0; }
+  .js-s7-header { max-width: var(--js-read); margin: 0 auto 48px; }
+  .js-s7-header h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 14px; font-weight: 700; }
+  .js-s7-header .js-subtitle { font-size: 17px; color: var(--js-text-soft); font-family: var(--js-font-sans); }
+  .js-s7-body { max-width: var(--js-read); margin: 0 auto; }
+  .js-s7-body p { font-size: 17px; line-height: 2; color: var(--js-text); margin-bottom: 1.4em; }
+  .js-scenarios { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 48px; }
+  .js-scenario-tag { padding: 12px 24px; background: var(--js-bg-sand); color: var(--js-primary); font-size: 15px; font-family: var(--js-font-sans); font-weight: 500; letter-spacing: 0.04em; border-radius: 999px; border: 1px solid var(--js-line); }
+
+  .js-s8 { background: var(--js-bg-sand); padding: 140px 0; text-align: center; }
+  .js-s8-inner { max-width: 640px; margin: 0 auto; }
+  .js-s8 h2 { font-size: clamp(30px, 3.6vw, 42px); line-height: 1.5; font-weight: 700; margin-bottom: 32px; color: var(--js-primary); }
+  .js-s8-body { margin-bottom: 48px; }
+  .js-s8-body p { font-size: 17px; line-height: 2; color: var(--js-text-soft); margin-bottom: 1.4em; }
+  .js-s8-body p:last-child { font-family: var(--js-font-serif); font-weight: 500; color: var(--js-primary); font-size: 19px; margin-top: 24px; }
+  .js-s8 .js-cta-group { justify-content: center; }
+
+  @media (max-width: 900px) {
+    .js-hero-inner { grid-template-columns: 1fr; gap: 48px; }
+    .js-hero-visual { order: 2; max-width: 240px; margin: 12px auto 0; justify-self: center; }
+    .js-hero-text { order: 1; text-align: left; }
+    .js-hero-visual-caption { position: static; transform: none; margin-top: 20px; justify-content: center; }
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 16.5px; line-height: 1.88; }
+    section { padding: 80px 0; }
+    .js-container { padding: 0 24px; }
+    .js-hero { min-height: auto; padding: 88px 0 72px; }
+    .js-hero-inner { gap: 36px; }
+    .js-hero-tag { font-size: 11px; padding: 5px 12px; letter-spacing: 0.28em; margin-bottom: 24px; }
+    .js-hero h1 { font-size: 28px; line-height: 1.5; margin-bottom: 20px; letter-spacing: 0.03em; }
+    .js-hero-sub { font-size: 16.5px; line-height: 1.95; margin-bottom: 20px; }
+    .js-hero-definition { font-size: 14.5px; padding-top: 18px; margin-top: 20px; margin-bottom: 36px; letter-spacing: 0.04em; }
+    .js-hero-visual { max-width: 220px; }
+    .js-hero-visual-caption { gap: 14px; font-size: 10.5px; }
+    .js-cta-group { flex-direction: column; align-items: stretch; gap: 14px; }
+    .js-btn { width: 100%; padding: 16px 24px; }
+    .js-eyebrow { gap: 10px; margin-bottom: 22px; padding-bottom: 8px; }
+    .js-eyebrow-num { font-size: 13px; }
+    .js-eyebrow-label { font-size: 13px; letter-spacing: 0.16em; }
+    .js-eyebrow-en { font-size: 10px; }
+    .js-s2 p { font-size: 16.5px; margin-bottom: 1.85em; }
+    .js-s2-lead { font-size: 17px; padding-left: 16px; margin-bottom: 40px; }
+    .js-s3 { padding: 80px 0; }
+    .js-s3-header { margin-bottom: 48px; }
+    .js-s3-definition { font-size: 15.5px; padding: 20px 24px; line-height: 1.85; }
+    .js-s3-grid { grid-template-columns: 1fr; gap: 16px; }
+    .js-s3-card { padding: 40px 28px 36px; }
+    .js-s3-card h3 { font-size: 20px; }
+    .js-s3-card-method { font-size: 14px; }
+    .js-s3-card p { font-size: 15.5px; }
+    .js-s4 { padding: 80px 0; }
+    .js-s4-item { padding: 32px 28px; }
+    .js-s4-item .js-opener { font-size: 18px; }
+    .js-s4-closing { margin-top: 48px; }
+    .js-s4-closing p { font-size: 16.5px; }
+    .js-s5 { padding: 80px 0; }
+    .js-s5-header h2 { font-size: 26px; }
+    .js-s5-header .js-subtitle { font-size: 16.5px; }
+    .js-checklist li { padding: 14px 0 14px 44px; font-size: 16.5px; }
+    .js-checklist li::before { top: 14px; font-size: 12px; }
+    .js-s6 { padding: 100px 0; }
+    .js-s6 h2 { font-size: 26px; }
+    .js-s6 .js-s6-sub { font-size: 16.5px; margin-bottom: 40px; }
+    .js-s6-body p { font-size: 16.5px; }
+    .js-s7 { padding: 80px 0; }
+    .js-scenarios { gap: 10px; }
+    .js-scenario-tag { font-size: 14px; padding: 10px 20px; }
+    .js-s8 { padding: 90px 0; }
+    .js-s8 h2 { font-size: 26px; }
+    .js-s8-body p:last-child { font-size: 17px; }
+  }
+
+  @media (max-width: 380px) {
+    .js-container { padding: 0 20px; }
+    .js-hero h1 { font-size: 26px; }
+    .js-hero-visual { max-width: 200px; }
+  }
+</style>
+</head>
+<body>
+<section class="js-hero">
+  <div class="js-container">
+    <div class="js-hero-inner">
+      <div class="js-hero-text">
+        <span class="js-hero-tag">BRAND · ABOUT</span>
+        <h1>文案像你，<br>不只是寫文案</h1>
+        <p class="js-hero-sub">我們在做的，<br>是幫助一個人把自己整理到能被市場理解。</p>
+        <div class="js-hero-definition">以 <em>自我轉譯定位模型™</em> 為核心，<br>把模糊的你，整理成市場看得懂的語言。</div>
+        <div class="js-cta-group">
+          <a href="#coaching" class="js-btn js-btn-primary">認識陪跑服務</a>
+          <a href="#method" class="js-btn js-btn-outline">看方法模組</a>
+        </div>
+      </div>
+      <div class="js-hero-visual">
+        <svg class="js-hero-svg" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-labelledby="js-visual-title">
+          <title id="js-visual-title">自我轉譯定位模型：自我探索、價值轉譯、商業定位</title>
+          <path d="M 145,220 C 135,145 185,75 255,58 C 325,40 395,75 425,145 C 450,205 435,275 390,320 C 345,365 280,385 215,360 C 165,340 152,290 145,220 Z" fill="#2f4555" opacity="0.92"/>
+          <path d="M 385,345 C 455,335 520,385 528,455 C 536,520 495,570 430,572 C 360,575 285,540 255,480 C 225,420 250,365 310,348 C 340,340 365,342 385,345 Z" fill="#ff914d" opacity="0.92"/>
+          <path d="M 310,315 C 345,300 385,310 395,345 C 402,370 390,395 365,405 C 340,415 310,405 295,380 C 283,360 290,328 310,315 Z" fill="#6b7c6a" opacity="0.55"/>
+        </svg>
+        <div class="js-hero-visual-caption">
+          <span class="js-caption-item"><span class="js-caption-dot js-caption-dot-blue"></span><span class="js-caption-label">自我探索</span></span>
+          <span class="js-caption-item"><span class="js-caption-dot js-caption-dot-meet"></span><span class="js-caption-label">價值轉譯</span></span>
+          <span class="js-caption-item"><span class="js-caption-dot js-caption-dot-orange"></span><span class="js-caption-label">商業定位</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="js-s2">
+  <div class="js-container"><div class="js-read">
+    <div class="js-eyebrow"><span class="js-eyebrow-num">01</span><span class="js-eyebrow-label">問題意識</span><span class="js-eyebrow-en">THE REAL PROBLEM</span></div>
+    <h2>很多人以為自己卡在「不會寫」</h2>
+    <p class="js-s2-lead">真正卡住的，從來不是文字能力，而是前面的判斷還不夠清楚。</p>
+    <p>文案像你不是單純的文案代寫服務。<br>我們更在意的，是一個人在開口之前，有沒有先想清楚：</p>
+    <p>自己到底要說什麼、為什麼這樣說、什麼該留、什麼該刪，<br>以及——怎麼在保有自己的前提下，讓市場真的聽得懂。</p>
+    <p>當定位模糊、重點分散、排序混亂，<br>文字就算修得再順，也只是比較流暢的模糊。<br>看起來有寫，<span class="js-emphasis">實際上還是沒說清楚。</span></p>
+    <p>文案像你想處理的，正是這一段。</p>
+  </div></div>
+</section>
+
+<section class="js-s3" id="method">
+  <div class="js-container">
+    <div class="js-s3-header">
+      <div class="js-eyebrow js-eyebrow-center"><span class="js-eyebrow-num">02</span><span class="js-eyebrow-label">方法模組</span><span class="js-eyebrow-en">JUDGMENT MODULES</span></div>
+      <h2>我們賣的不是文案本身<br>而是文案背後的判斷力</h2>
+      <p class="js-s3-definition">一段好的表達，不是靠句子漂亮撐起來的。<br>背後是<strong>三個階段、三種不同的判斷</strong>——缺一個，文字就會變成流暢的模糊。</p>
+    </div>
+    <div class="js-wide">
+      <div class="js-s3-grid">
+        <div class="js-s3-card"><span class="js-s3-card-index">判斷 I</span><div class="js-s3-card-title-group"><span class="js-s3-card-phase">下筆前</span><h3>核心釐清</h3><span class="js-s3-card-method">What to say</span></div><p>先釐清自己真正要傳達的核心是什麼——而不是急著把所有想講的都塞進去。</p></div>
+        <div class="js-s3-card"><span class="js-s3-card-index">判斷 II</span><div class="js-s3-card-title-group"><span class="js-s3-card-phase">下筆中</span><h3>排序鋪陳</h3><span class="js-s3-card-method">How to unfold</span></div><p>知道怎麼排序、鋪陳、聚焦，讓讀者願意從第一句看到最後一句。</p></div>
+        <div class="js-s3-card"><span class="js-s3-card-index">判斷 III</span><div class="js-s3-card-title-group"><span class="js-s3-card-phase">下筆後</span><h3>取捨判斷</h3><span class="js-s3-card-method">What to keep</span></div><p>判斷哪些內容雖然不討喜但不能刪，哪些內容雖然討喜卻不該留。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="js-s4"><div class="js-container"><div class="js-s4-header"><div class="js-eyebrow js-eyebrow-center"><span class="js-eyebrow-num">03</span><span class="js-eyebrow-label">適合對象</span><span class="js-eyebrow-en">WHO IT'S FOR</span></div><h2>如果你也正處於這些狀態</h2><p class="js-subtitle">這些不是缺點，而是前面的判斷還沒到位</p></div><div class="js-s4-list"><div class="js-s4-item"><span class="js-opener">你可能不是沒有專業</span><p>而是有太多東西都想說，反而不知道該先說哪一個。</p></div><div class="js-s4-item"><span class="js-opener">你可能也不是沒有想法</span><p>而是腦中有很多感覺、很多經驗、很多價值觀，卻很難把它整理成市場聽得懂的語言。</p></div><div class="js-s4-item"><span class="js-opener">你可能寫得出字</span><p>但總覺得文字裡不是太平，就是太散；不是太像別人，就是太像自己日記。最後變成：有表達，卻沒有真正被理解。</p></div></div></div></section>
+
+<section class="js-s5" id="coaching"><div class="js-container"><div class="js-s5-header"><div class="js-eyebrow"><span class="js-eyebrow-num">04</span><span class="js-eyebrow-label">陪跑服務</span><span class="js-eyebrow-en">COACHING</span></div><h2>陪跑，不只是陪你寫</h2><p class="js-subtitle">而是陪你把整個表達系統整理起來</p></div><div class="js-s5-body"><p class="js-s5-intro">文案像你的陪跑服務，不是單點式地幫你修某篇文、改某一頁介紹。<br>而是從更上游開始處理：</p><ul class="js-checklist"><li>你現在到底在賣什麼</li><li>市場目前會怎麼理解你</li><li>你真正有價值的部分，現在有沒有被看見</li><li>哪一條主線最值得先打</li><li>你的語氣、定位、內容與產品，有沒有彼此打架</li></ul></div></div></section>
+
+<section class="js-s6"><div class="js-container"><div class="js-s6-inner"><div class="js-eyebrow js-eyebrow-center"><span class="js-eyebrow-num">05</span><span class="js-eyebrow-label">核心信念</span><span class="js-eyebrow-en">WHAT WE BELIEVE</span></div><h2>想清楚，才能寫清楚</h2><p class="js-s6-sub">寫清楚你自己，市場才看得懂你</p></div></div></section>
+
+<section class="js-s7"><div class="js-container"><div class="js-s7-header"><div class="js-eyebrow"><span class="js-eyebrow-num">06</span><span class="js-eyebrow-label">應用情境</span><span class="js-eyebrow-en">USE CASES</span></div><h2>文案像你在做的事</h2><p class="js-subtitle">是幫助你在各種情境下，都被正確理解</p></div></div></section>
+
+<section class="js-s8" id="apply"><div class="js-container"><div class="js-s8-inner"><h2>如果你也正在整理自己</h2><div class="js-s8-body"><p>你不一定需要更大聲，<br>有時候你只是需要先更清楚。</p><p>先想清楚，再寫清楚。<br>寫清楚你自己，市場才看得懂你。</p></div><div class="js-cta-group"><a href="#" class="js-btn js-btn-primary">預約陪跑諮詢</a><a href="#" class="js-btn js-btn-outline">先從課程開始</a></div></div></div></section>
+</body>
+</html>
